@@ -1,0 +1,5 @@
+reports/*.pdf
+.venv/
+__pycache__/
+.pytest_cache/
+.gstack/

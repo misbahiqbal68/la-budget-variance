@@ -1,0 +1,15 @@
+{
+  "_note": "The mission asks you to decide the headline, evidence and recommendation in your own words. Replace each DRAFT, then run: python make_memo.py",
+  "to": "Budget Director, City of Los Angeles",
+  "from": "Budget Analyst",
+  "date": "December 21, 2026",
+  "headline": "DRAFT: The Fire Department spent $118.8 million (14.5%) more than its adopted budget in fiscal 2025, mainly because a new sworn pay agreement wasn't budgeted, ambulance program payments sit in a citywide reserve, and sworn overtime rose.",
+  "evidence": [
+    "DRAFT: Three accounts explain 87% of the gap: sworn salaries (+$45.6M), contractual services (+$36.9M) and sworn overtime (+$20.4M).",
+    "DRAFT: Sworn salaries were cut in the adopted budget even as a new labor agreement raised pay; the city's own February report names that agreement as a main cause.",
+    "DRAFT: The wildfires explain only part of it: sworn overtime stayed at $25M in fiscal 2026, after the fires. About $16M of the gap sits in other accounts and isn't explained here."
+  ],
+  "trend": "DRAFT: The gap repeats: Fire spent more than its adopted budget in all three years, and raising the budget in 2026 narrowed the gap but didn't close it.",
+  "recommendation": "DRAFT: Budget the ambulance program payments and the full cost of signed labor agreements inside Fire's own accounts, and review sworn overtime monthly against a realistic base of about $25 million.",
+  "follow_up": "Ask the Fire Department why sworn overtime stayed high in 2026, and how much of the 2025 overtime FEMA will reimburse."
+}

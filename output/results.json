@@ -1,0 +1,493 @@
+{
+  "rows": 2420,
+  "totals": {
+    "2024": {
+      "adopted_budget": 9275.7,
+      "final_budget": 10086.3,
+      "actual_spending": 9307.8
+    },
+    "2025": {
+      "adopted_budget": 9384.0,
+      "final_budget": 10196.1,
+      "actual_spending": 9514.0
+    },
+    "2026": {
+      "adopted_budget": 9559.9,
+      "final_budget": 10188.2,
+      "actual_spending": 9551.3
+    }
+  },
+  "ranking_2025": [
+    {
+      "department": "Non-Departmental - Unappropriated Balance",
+      "adopted_budget": 338.45,
+      "final_budget": 96.76,
+      "actual_spending": 0.0,
+      "gap_adopted": -338.45,
+      "gap_final": -96.76,
+      "pct_adopted": -100.0,
+      "pct_final": -100.0,
+      "added_during_year": -241.69,
+      "kind": "holding account, $0 spent"
+    },
+    {
+      "department": "Non-Departmental - Liability Claims",
+      "adopted_budget": 87.37,
+      "final_budget": 289.81,
+      "actual_spending": 286.54,
+      "gap_adopted": 199.17,
+      "gap_final": -3.27,
+      "pct_adopted": 228.0,
+      "pct_final": -1.1,
+      "added_during_year": 202.44,
+      "kind": "spending above plan"
+    },
+    {
+      "department": "Non-Departmental - General City Purposes",
+      "adopted_budget": 342.0,
+      "final_budget": 306.41,
+      "actual_spending": 163.25,
+      "gap_adopted": -178.75,
+      "gap_final": -143.16,
+      "pct_adopted": -52.3,
+      "pct_final": -46.7,
+      "added_during_year": -35.59,
+      "kind": "spending below plan"
+    },
+    {
+      "department": "Non-Departmental - General",
+      "adopted_budget": 2172.06,
+      "final_budget": 2296.43,
+      "actual_spending": 2295.95,
+      "gap_adopted": 123.89,
+      "gap_final": -0.48,
+      "pct_adopted": 5.7,
+      "pct_final": -0.0,
+      "added_during_year": 124.36,
+      "kind": "spending above plan"
+    },
+    {
+      "department": "Fire",
+      "adopted_budget": 819.64,
+      "final_budget": 969.18,
+      "actual_spending": 938.43,
+      "gap_adopted": 118.79,
+      "gap_final": -30.75,
+      "pct_adopted": 14.5,
+      "pct_final": -3.2,
+      "added_during_year": 149.54,
+      "kind": "spending above plan"
+    },
+    {
+      "department": "Police",
+      "adopted_budget": 1981.61,
+      "final_budget": 2078.63,
+      "actual_spending": 2052.65,
+      "gap_adopted": 71.04,
+      "gap_final": -25.97,
+      "pct_adopted": 3.6,
+      "pct_final": -1.2,
+      "added_during_year": 97.02,
+      "kind": "spending above plan"
+    },
+    {
+      "department": "Mayor",
+      "adopted_budget": 10.13,
+      "final_budget": 92.25,
+      "actual_spending": 68.38,
+      "gap_adopted": 58.25,
+      "gap_final": -23.88,
+      "pct_adopted": 575.0,
+      "pct_final": -25.9,
+      "added_during_year": 82.12,
+      "kind": "spending above plan"
+    },
+    {
+      "department": "General Services",
+      "adopted_budget": 259.41,
+      "final_budget": 411.87,
+      "actual_spending": 311.24,
+      "gap_adopted": 51.83,
+      "gap_final": -100.63,
+      "pct_adopted": 20.0,
+      "pct_final": -24.4,
+      "added_during_year": 152.46,
+      "kind": "spending above plan"
+    },
+    {
+      "department": "City Attorney",
+      "adopted_budget": 176.34,
+      "final_budget": 210.01,
+      "actual_spending": 205.94,
+      "gap_adopted": 29.59,
+      "gap_final": -4.07,
+      "pct_adopted": 16.8,
+      "pct_final": -1.9,
+      "added_during_year": 33.66,
+      "kind": "spending above plan"
+    },
+    {
+      "department": "Public Works - Board Of Public Works",
+      "adopted_budget": 27.54,
+      "final_budget": 67.07,
+      "actual_spending": 55.45,
+      "gap_adopted": 27.9,
+      "gap_final": -11.63,
+      "pct_adopted": 101.3,
+      "pct_final": -17.3,
+      "added_during_year": 39.53,
+      "kind": "spending above plan"
+    },
+    {
+      "department": "Building And Safety",
+      "adopted_budget": 155.76,
+      "final_budget": 156.82,
+      "actual_spending": 134.62,
+      "gap_adopted": -21.13,
+      "gap_final": -22.2,
+      "pct_adopted": -13.6,
+      "pct_final": -14.2,
+      "added_during_year": 1.06,
+      "kind": "spending below plan"
+    },
+    {
+      "department": "Council",
+      "adopted_budget": 37.16,
+      "final_budget": 72.28,
+      "actual_spending": 54.5,
+      "gap_adopted": 17.33,
+      "gap_final": -17.78,
+      "pct_adopted": 46.6,
+      "pct_final": -24.6,
+      "added_during_year": 35.12,
+      "kind": "spending above plan"
+    },
+    {
+      "department": "Public Works - Sanitation",
+      "adopted_budget": 417.4,
+      "final_budget": 427.3,
+      "actual_spending": 400.55,
+      "gap_adopted": -16.85,
+      "gap_final": -26.75,
+      "pct_adopted": -4.0,
+      "pct_final": -6.3,
+      "added_during_year": 9.9,
+      "kind": "spending below plan"
+    },
+    {
+      "department": "City Clerk",
+      "adopted_budget": 20.09,
+      "final_budget": 36.79,
+      "actual_spending": 34.88,
+      "gap_adopted": 14.8,
+      "gap_final": -1.91,
+      "pct_adopted": 73.7,
+      "pct_final": -5.2,
+      "added_during_year": 16.7,
+      "kind": "spending above plan"
+    },
+    {
+      "department": "Non-Departmental - Human Resources Benefits",
+      "adopted_budget": 915.7,
+      "final_budget": 936.69,
+      "actual_spending": 930.49,
+      "gap_adopted": 14.79,
+      "gap_final": -6.2,
+      "pct_adopted": 1.6,
+      "pct_final": -0.7,
+      "added_during_year": 21.0,
+      "kind": "spending above plan"
+    }
+  ],
+  "all_departments_2025": {
+    "adopted_budget": 9384.0,
+    "final_budget": 10196.1,
+    "actual_spending": 9514.0,
+    "gap_adopted": 130.1,
+    "gap_final": -682.1
+  },
+  "fire_2025": {
+    "gap_adopted": 118.79,
+    "gap_pct": 14.5,
+    "gap_final": -30.75,
+    "accounts": [
+      {
+        "account": "Salaries Sworn",
+        "group": "Salaries And Benefits",
+        "adopted": 473.17,
+        "final": 520.32,
+        "actual": 518.73,
+        "gap": 45.55
+      },
+      {
+        "account": "Contractual Services",
+        "group": "Expenses",
+        "adopted": 17.4,
+        "final": 58.26,
+        "actual": 54.3,
+        "gap": 36.9
+      },
+      {
+        "account": "Overtime Sworn",
+        "group": "Salaries And Benefits",
+        "adopted": 4.46,
+        "final": 32.05,
+        "actual": 24.83,
+        "gap": 20.36
+      },
+      {
+        "account": "Field Equipment Expense",
+        "group": "Expenses",
+        "adopted": 3.71,
+        "final": 10.22,
+        "actual": 9.97,
+        "gap": 6.26
+      },
+      {
+        "account": "Overtime General",
+        "group": "Salaries And Benefits",
+        "adopted": 1.39,
+        "final": 4.29,
+        "actual": 4.02,
+        "gap": 2.64
+      },
+      {
+        "account": "Overtime Variable Staffing",
+        "group": "Salaries And Benefits",
+        "adopted": 14.6,
+        "final": 24.72,
+        "actual": 17.08,
+        "gap": 2.48
+      },
+      {
+        "account": "Operating Supplies",
+        "group": "Expenses",
+        "adopted": 8.35,
+        "final": 12.24,
+        "actual": 10.55,
+        "gap": 2.21
+      },
+      {
+        "account": "Unused Sick Time",
+        "group": "Salaries And Benefits",
+        "adopted": 5.36,
+        "final": 4.07,
+        "actual": 3.8,
+        "gap": -1.56
+      },
+      {
+        "account": "Sworn Bonuses",
+        "group": "Salaries And Benefits",
+        "adopted": 5.89,
+        "final": 8.24,
+        "actual": 7.41,
+        "gap": 1.52
+      },
+      {
+        "account": "Salaries General",
+        "group": "Salaries And Benefits",
+        "adopted": 39.87,
+        "final": 41.96,
+        "actual": 41.36,
+        "gap": 1.48
+      },
+      {
+        "account": "Uniforms",
+        "group": "Expenses",
+        "adopted": 4.45,
+        "final": 4.45,
+        "actual": 3.44,
+        "gap": -1.0
+      },
+      {
+        "account": "Office And Administrative",
+        "group": "Expenses",
+        "adopted": 3.1,
+        "final": 5.57,
+        "actual": 4.07,
+        "gap": 0.97
+      },
+      {
+        "account": "Rescue Supplies And Expense",
+        "group": "Expenses",
+        "adopted": 3.59,
+        "final": 4.49,
+        "actual": 4.33,
+        "gap": 0.74
+      },
+      {
+        "account": "Salaries As Needed",
+        "group": "Salaries And Benefits",
+        "adopted": 0.11,
+        "final": 0.65,
+        "actual": 0.49,
+        "gap": 0.38
+      },
+      {
+        "account": "Printing And Binding",
+        "group": "Expenses",
+        "adopted": 0.37,
+        "final": 0.35,
+        "actual": 0.13,
+        "gap": -0.23
+      },
+      {
+        "account": "Overtime Constant Staffing",
+        "group": "Salaries And Benefits",
+        "adopted": 229.12,
+        "final": 232.54,
+        "actual": 229.33,
+        "gap": 0.21
+      },
+      {
+        "account": "Contract Brush Clearance",
+        "group": "Expenses",
+        "adopted": 3.5,
+        "final": 3.5,
+        "actual": 3.42,
+        "gap": -0.08
+      },
+      {
+        "account": "Water Control Devices",
+        "group": "Expenses",
+        "adopted": 0.92,
+        "final": 0.87,
+        "actual": 0.87,
+        "gap": -0.05
+      },
+      {
+        "account": "Construction Expense",
+        "group": "Expenses",
+        "adopted": 0.27,
+        "final": 0.27,
+        "actual": 0.24,
+        "gap": -0.03
+      },
+      {
+        "account": "Transportation",
+        "group": "Expenses",
+        "adopted": 0.0,
+        "final": 0.05,
+        "actual": 0.03,
+        "gap": 0.02
+      },
+      {
+        "account": "Travel",
+        "group": "Expenses",
+        "adopted": 0.02,
+        "final": 0.08,
+        "actual": 0.04,
+        "gap": 0.02
+      },
+      {
+        "account": "Investigations",
+        "group": "Expenses",
+        "adopted": 0.01,
+        "final": 0.01,
+        "actual": 0.0,
+        "gap": -0.01
+      }
+    ],
+    "top3": [
+      "Salaries Sworn",
+      "Contractual Services",
+      "Overtime Sworn"
+    ],
+    "top3_gap": 102.82,
+    "top3_share_pct": 86.6,
+    "rest_gap": 15.98
+  },
+  "fire_by_year": {
+    "2024": {
+      "adopted_budget": 837.2,
+      "final_budget": 912.4,
+      "actual_spending": 891.9
+    },
+    "2025": {
+      "adopted_budget": 819.6,
+      "final_budget": 969.2,
+      "actual_spending": 938.4
+    },
+    "2026": {
+      "adopted_budget": 897.8,
+      "final_budget": 1014.2,
+      "actual_spending": 987.7
+    }
+  },
+  "top3_by_year": {
+    "Salaries Sworn": {
+      "2024": {
+        "adopted": 494.0,
+        "actual": 471.5
+      },
+      "2025": {
+        "adopted": 473.2,
+        "actual": 518.7
+      },
+      "2026": {
+        "adopted": 524.9,
+        "actual": 543.5
+      }
+    },
+    "Contractual Services": {
+      "2024": {
+        "adopted": 13.4,
+        "actual": 53.1
+      },
+      "2025": {
+        "adopted": 17.4,
+        "actual": 54.3
+      },
+      "2026": {
+        "adopted": 14.8,
+        "actual": 63.0
+      }
+    },
+    "Overtime Sworn": {
+      "2024": {
+        "adopted": 6.5,
+        "actual": 7.6
+      },
+      "2025": {
+        "adopted": 4.5,
+        "actual": 24.8
+      },
+      "2026": {
+        "adopted": 6.5,
+        "actual": 25.0
+      }
+    }
+  },
+  "causes": [
+    {
+      "cause": "One-time event: the January 2025 windstorm and wildfires",
+      "prediction": "Overtime jumps in 2025 and falls back in 2026",
+      "found": "Sworn overtime went from $7.6M (2024) to $24.8M (2025) and stayed at $25.0M (2026)",
+      "verdict": "Explains part of 2025 only; the overtime didn't fade"
+    },
+    {
+      "cause": "Pay rates rose: new sworn labor agreement",
+      "prediction": "Salary accounts rise at the same time, in Police too",
+      "found": "Fire salaries and benefits spent $847.0M against $774.0M adopted; Police spent $1943.6M against $1858.7M",
+      "verdict": "Fits, and the city's reports name it"
+    },
+    {
+      "cause": "Budget set low",
+      "prediction": "The adopted budget falls while spending doesn't",
+      "found": "Sworn salaries' adopted budget was cut from $494.0M to $473.2M while spending rose from $471.5M to $518.7M",
+      "verdict": "Fits; the city restored it to $524.9M in 2026, and spending still beat it"
+    },
+    {
+      "cause": "Known cost budgeted elsewhere: ambulance program payments",
+      "prediction": "Contractual Services is over every year by a similar amount",
+      "found": "Contractual Services spent $53.1M vs $13.4M (2024), $54.3M vs $17.4M (2025), $63.0M vs $14.8M (2026)",
+      "verdict": "Fits; the reports fund these payments from a citywide reserve, not Fire's budget"
+    },
+    {
+      "cause": "Spending moved between years",
+      "prediction": "A year over budget next to a year under it",
+      "found": "Fire spent more than adopted in all three years: 2024 +$54.7M, 2025 +$118.8M, 2026 +$89.9M",
+      "verdict": "Ruled out"
+    }
+  ]
+}
